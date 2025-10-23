@@ -1,0 +1,2 @@
+Write a short, friendly introduction (2-3 sentences) to a new user
+explaining what this GenAI demo project does and how to run it.
